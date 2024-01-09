@@ -1,0 +1,1 @@
+The project has 3 environments with Docker (development, production and testing)
