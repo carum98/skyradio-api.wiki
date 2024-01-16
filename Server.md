@@ -15,5 +15,5 @@ node -e "require('./src/core/migrations.core.js').init()"
 
 Download file from server
 ```bash
-scp root@64.23.164.198:~/api/backup_0.0.1_2024-01-15.sql ~/Downloads
+scp root@<ip-server>:<origin> <destination>
 ```
